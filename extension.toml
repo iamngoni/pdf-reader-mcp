@@ -1,0 +1,10 @@
+id = "pdf-reader-mcp"
+name = "PDF Reader MCP"
+description = "Model Context Protocol server for reading and extracting text from PDF files"
+version = "0.0.1"
+schema_version = 1
+authors = ["Ngonidzashe Mangudya <imngonii@gmail.com>"]
+repository = "https://github.com/iamngoni/pdf-reader-mcp"
+
+[context_servers.pdf-reader-mcp]
+name = "PDF Reader MCP"
